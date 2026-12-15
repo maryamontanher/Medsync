@@ -1,0 +1,261 @@
+/*
+ * Ajustes para telas pequenas.
+ * Carregado por último em todas as páginas, depois dos estilos de cada tela.
+ */
+
+img,
+video {
+    max-width: 100%;
+}
+
+@media (max-width: 768px) {
+
+    /* ---------- Barra de navegação ---------- */
+    .navbar {
+        flex-wrap: nowrap;
+        padding-left: 16px !important;
+        padding-right: 16px !important;
+        gap: 12px;
+    }
+
+    .navbar > a {
+        white-space: nowrap;
+    }
+
+    .navbar .logo img,
+    .navbar > a > img,
+    .navbar > img {
+        width: 110px;
+        height: auto;
+    }
+
+    .nav-links {
+        gap: 12px;
+        margin: 0;
+        padding: 0;
+    }
+
+    .nav-links li {
+        margin: 0;
+    }
+
+    .nav-links a {
+        font-size: 0.95rem;
+        white-space: nowrap;
+    }
+
+    /* ---------- Formulários de cadastro ---------- */
+    body.pagina-cadastro {
+        padding: 70px 12px 24px !important;
+    }
+
+    .pagina-cadastro .container {
+        width: 100%;
+        max-width: 100%;
+        margin: 24px auto;
+        padding: 20px 16px;
+    }
+
+    .pagina-cadastro .separando {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .pagina-cadastro .formdadireita,
+    .pagina-cadastro .formdaesquerda {
+        min-width: 0;
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .pagina-cadastro .formdadireita {
+        margin-left: 0;
+    }
+
+    .pagina-cadastro .separando > div {
+        width: 100%;
+    }
+
+    .pagina-cadastro .radio-container {
+        max-width: 100%;
+        flex-wrap: wrap;
+    }
+
+    .pagina-cadastro h1 {
+        font-size: 1.6rem;
+    }
+
+    /* ---------- Tabelas de cadastro (rolagem horizontal) ---------- */
+    .table-container {
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .table-container table {
+        display: table !important;
+        min-width: 900px;
+    }
+
+    .table-container thead {
+        display: table-header-group !important;
+    }
+
+    .table-container thead tr,
+    .table-container tbody tr {
+        display: table-row !important;
+        margin: 0;
+    }
+
+    .table-container tbody {
+        display: table-row-group !important;
+    }
+
+    .table-container th,
+    .table-container td {
+        display: table-cell !important;
+        position: static;
+        padding: 8px !important;
+        min-height: 0;
+    }
+
+    .table-container td::before {
+        content: none !important;
+    }
+
+    .table-container td input,
+    .table-container td select {
+        min-width: 120px;
+    }
+
+    /* ---------- Botão de filtros ao lado da busca ---------- */
+    [data-bs-target="#filtrosCollapse"] {
+        width: auto !important;
+        flex-shrink: 0;
+        white-space: nowrap;
+    }
+
+    /* ---------- Telas de perfil (foto + dados) ---------- */
+    .perfil-container {
+        flex-direction: column;
+        width: 100%;
+        margin: 90px 12px 24px;
+    }
+
+    .foto-lado,
+    .form-lado {
+        width: 100% !important;
+    }
+
+    .foto-lado {
+        padding: 24px 16px;
+    }
+
+    .form-lado {
+        padding: 24px 16px !important;
+    }
+
+    .form-col {
+        min-width: 0 !important;
+        flex: 1 1 100%;
+    }
+
+    .botoes {
+        flex-wrap: wrap;
+    }
+
+    .modal-conteudo {
+        width: 92% !important;
+        max-width: 350px;
+    }
+}
+
+.carrossel-painel {
+    overflow: hidden;
+}
+
+@media (max-width: 768px) {
+
+    /* ---------- Página inicial ---------- */
+    .pagina-inicial .nav-links li:not(:last-child) {
+        display: none;
+    }
+
+    .pagina-inicial .nav-links a {
+        font-size: 1.4rem;
+    }
+
+    .pagina-inicial .hero {
+        height: auto;
+        min-height: calc(100vh - 70px);
+        padding: 48px 20px;
+    }
+
+    .pagina-inicial .hero::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: rgba(10, 78, 83, 0.55);
+    }
+
+    .pagina-inicial .content h1 {
+        font-size: 2rem;
+    }
+
+    .pagina-inicial .content p br {
+        display: none;
+    }
+
+    .pagina-inicial .sobre-nos,
+    .pagina-inicial .beneficios,
+    .pagina-inicial .departamentos-section,
+    .pagina-inicial .contact-section {
+        padding: 48px 20px;
+    }
+
+    .pagina-inicial .sobre-nos-texto h2,
+    .pagina-inicial .beneficios h2,
+    .pagina-inicial .departamentos-section h2,
+    .pagina-inicial .contact-section h2 {
+        font-size: 1.8rem;
+    }
+
+    .pagina-inicial #sobre-nos-carrosel img {
+        width: 100%;
+    }
+
+    .pagina-inicial .form-row {
+        flex-direction: column;
+    }
+
+    .pagina-inicial .footer-box {
+        padding: 0 16px;
+    }
+
+    .pagina-inicial .footer-box:not(:first-child) {
+        border-left: none;
+    }
+
+    /* ---------- Painéis do paciente ---------- */
+    .painel-paciente .nav-links li:not(:last-child) {
+        display: none;
+    }
+
+    .painel-paciente .nav-links a {
+        font-size: 1.3rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .painel-paciente .carrossel-container,
+    .painel-paciente .carrossel-painel {
+        height: auto;
+    }
+
+    .painel-paciente .carrossel-painel img {
+        height: auto;
+    }
+
+    .painel-paciente .main-container {
+        margin-top: 70px !important;
+    }
+}

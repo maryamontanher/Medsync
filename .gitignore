@@ -1,0 +1,28 @@
+# Configuração local com senhas — use .env.example como modelo
+.env
+.env.*
+!.env.example
+
+# Dependências do Composer
+vendor/
+
+# Arquivos enviados por usuários (fotos de perfil)
+public/uploads/**
+!public/uploads/*/
+!public/uploads/.htaccess
+!public/uploads/*/.gitkeep
+
+# Dumps de banco com dados reais
+database/*.sql
+!database/schema.sql
+!database/seed.sql
+*.sql.gz
+*.bak
+
+# Logs e arquivos de sistema/editor
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
